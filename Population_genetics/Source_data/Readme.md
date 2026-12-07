@@ -15,6 +15,7 @@ This directory contains the source data files underlying the figures and extende
 
 ## Notes
 1. **Retention of Extreme Values & Statistical Precision:** All original model outputs—including extreme values observed in certain accessions carrying large structural variants (SVs)—are retained without any outlier removal. Many existing methods for detecting climate-associated variants and predicting genetic offset were developed primarily for SNP data and may therefore underestimate or overestimate the contribution of SVs; we look forward to the development of new tools better tailored to SV-based analyses.
-2. **Impact of Seed Movement:** Human-mediated seed movement and exchange may weaken the correspondence between sample collection sites and the historical climates in which these accessions originally evolved.
-3. https://doi.org/10.5281/zenodo.24958006
+2. **Impact of Seed Movement:** Human-mediated seed movement and exchange may weaken the correspondence between sample collection sites and the historical climates in which these accessions originally evolved (doi.org/10.5281/zenodo.24958006)
+3. The projections depend on the climate scenario, and experiments are needed to test whether candidate variants affect plant survival or yield under different conditions.
+
 
