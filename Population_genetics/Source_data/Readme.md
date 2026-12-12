@@ -4,8 +4,8 @@ This directory contains the source data files underlying the figures and extende
 
 ## File Overview
 
-* `Source_Data_figure.xlsx`: Compiled source data for all main figures, excluding those provided in separate files below.
-* `Source_Data_Extended_Data_figure.xlsx`: Compiled source data for all extended data figures, excluding those provided in separate files below.
+* `Source_Data_figure.xlsx`: Compiled source data for all main figures.
+* `Source_Data_Extended_Data_figure.xlsx`: Compiled source data for all extended data figures.
 * `SourceData_Fig1b.xlsx`: Source data for **Fig. 1b**.
 * `SourceData_Fig4h.xlsx`: Source data for **Fig. 4h**.
 * `SourceData_Fig5c,e-f.xlsx`: Source data for **Fig. 5c, e–f**.
